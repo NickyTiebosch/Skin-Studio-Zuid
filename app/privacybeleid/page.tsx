@@ -27,7 +27,7 @@ const LAATST_BIJGEWERKT = "18 oktober 2026"
 
 export default function Privacybeleid() {
   return (
-    <main className="overflow-x-clip">
+    <main id="inhoud" className="overflow-x-clip">
       <Navbar />
 
       <article className="pt-36 pb-24 md:pt-44 md:pb-32 px-6">

@@ -69,7 +69,7 @@ export default async function Boeken({
         " Weet u nog niet welke behandeling bij u past? Kies dan een gratis intakegesprek; we kijken samen wat er nodig is."
 
   return (
-    <main className="overflow-x-clip">
+    <main id="inhoud" className="overflow-x-clip">
       <Navbar />
 
       <div className="pt-32 md:pt-40 px-6">
