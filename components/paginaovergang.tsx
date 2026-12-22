@@ -9,11 +9,10 @@ import * as React from "react"
  * hetzelfde element gaat.
  *
  * Dit kost geen enkele extra byte: `ViewTransition` zit in de React die Next.js
- * zelf meelevert. Wel moet `experimental.viewTransition` in next.config.mjs
- * aanstaan, anders bestaat de component niet.
+ * zelf meelevert. Sinds Next.js 16.3 is daar geen instelling meer voor nodig.
  *
- * Vandaar de terugval hieronder. Ontbreekt de component — vlag uit, of een
- * toekomstige versie die hem anders exporteert — dan worden de kinderen gewoon
+ * Vandaar de terugval hieronder. Ontbreekt de component, bijvoorbeeld in een
+ * toekomstige versie die hem anders exporteert, dan worden de kinderen gewoon
  * getoond en navigeert de site zoals altijd. Zonder die controle zou de pagina
  * in dat geval helemaal niet renderen, en dat is een te hoge prijs voor een
  * animatie.
