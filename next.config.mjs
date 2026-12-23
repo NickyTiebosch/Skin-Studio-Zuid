@@ -7,14 +7,9 @@ const nextConfig = {
   // alleen overbodig maar schadelijk — alles ging op volle grootte de lijn over.
   // Het tweede verborg type-fouten in een project dat op `strict: true` staat.
 
-  experimental: {
-    // Zet React's ViewTransition aan, zodat een behandelfoto van de homepage
-    // kan doorgroeien naar de kop van de behandelpagina in plaats van dat het
-    // scherm omklapt. Kost geen extra bytes: de component zit in de React die
-    // Next.js zelf meelevert. Zie components/paginaovergang.tsx, dat blijft
-    // werken als deze vlag ooit verdwijnt.
-    viewTransition: true,
-  },
+  // `experimental.viewTransition` stond hier voor de paginaovergangen. Sinds
+  // Next.js 16.3 werken die zonder instelling en bestaat de vlag niet meer;
+  // zie components/paginaovergang.tsx.
 }
 
 export default nextConfig
